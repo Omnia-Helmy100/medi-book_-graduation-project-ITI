@@ -212,3 +212,6 @@ body.dark-mode .empty-state h4 {
 body.dark-mode .empty-state p {
   color: #ccc;
 }
+:root {
+  color-scheme: light !important;
+}
