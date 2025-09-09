@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F8F9FB;
+  color: #333;
+  font-size: 0.9rem; 
+}
+h1 {
+  font-size: 1.8rem !important; 
+  font-weight: 800;
+  color: #0077B6;
+}
+h2 {
+  font-size: 1.5rem !important;
+  font-weight: 700;
+  color: #0077B6;
+}
+h3 {
+  font-size: 1.3rem !important;
+  font-weight: 600;
+  color: #0077B6;
+}
+
+p, .lead {
+  font-size: 0.95rem !important;
+}
+/* Buttons */
+.btn, .btn-primary {
+  font-size: 0.9rem !important;
+  padding: 0.45rem 0.9rem !important;
+  background: #0077B6 !important;
+  border: none;
+  transition: background .3s ease, transform .2s ease;
+}
+.btn-primary:hover {
+  background: #005F8A !important;
+  transform: scale(1.02);
+}
+/* Cards */
+.card-hover {
+  background: #fff;
+  border-radius: 10px;
+  transition: transform .25s ease, box-shadow .25s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1rem !important; 
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Hero */
+.hero {
+  min-height: 55vh; 
+  background: url("https://images.unsplash.com/photo-1580281657527-47d9c3fda3ae?q=80&w=1600&auto=format&fit=crop")
+    no-repeat center/cover;
+  position: relative;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+}
+.hero > div {
+  position: relative; 
+  text-align: center; 
+  color: white;
+  animation: fadeInDown .8s ease-in-out;
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Navbar */
+.navbar {
+  background: #0077B6 !important;
+  padding: 0.5rem 1rem !important; 
+}
+.nav-link {
+  color: #fff !important; 
+  font-weight: 500;
+  font-size: 0.95rem !important; 
+}
+.router-link-exact-active {
+  color: #CAF0F8 !important;
+}
+
+/* Input focus */
+.form-control, .form-select {
+  font-size: 0.9rem !important;
+  padding: 0.45rem 0.7rem !important;
+}
+.form-control:focus, .form-select:focus {
+  border-color: #00B4D8;
+  box-shadow: 0 0 0 .15rem rgba(0,180,216,0.25);
+}
+
+/* Icons */
+.bi, .fa-solid {
+  font-size: 1.2rem !important; 
+}
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+/* Dresses*/
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+  color: #90e0ef; 
+}
+
+/* navbar*/
+body.dark-mode .navbar {
+  background: #1f1f1f !important;
+}
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+body.dark-mode .nav-link.active {
+  background: rgba(255,255,255,0.1);
+}
+
+/* card */
+body.dark-mode .card-hover {
+  background: #1e1e1e;
+  color: #e0e0e0;
+  box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+}
+body.dark-mode .card-hover:hover {
+  box-shadow: 0 8px 20px rgba(255,255,255,0.1);
+}
+
+/* buttons */
+body.dark-mode .btn-primary {
+  background: #00b4d8 !important;
+}
+body.dark-mode .btn-primary:hover {
+  background: #0096c7 !important;
+}
+
+/* form */
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+}
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+  border-color: #00b4d8;
+  box-shadow: 0 0 0 .15rem rgba(0,180,216,0.25);
+}
+
+/* setting for dark mode */
+body.dark-mode, 
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode li,
+body.dark-mode td,
+body.dark-mode th,
+body.dark-mode label,
+body.dark-mode small {
+  color: #f1f1f1 !important;
+}
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #90e0ef !important; 
+}
+
+body.dark-mode a,
+body.dark-mode .router-link,
+body.dark-mode .nav-link {
+  color: #90e0ef !important;
+}
+body.dark-mode a:hover,
+body.dark-mode .router-link:hover,
+body.dark-mode .nav-link:hover {
+  color: #caf0f8 !important;
+}
+
+body.dark-mode table {
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+body.dark-mode thead {
+  background: #2a2a2a;
+  color: #90e0ef;
+}
+body.dark-mode tbody tr:hover {
+  background: #2f2f2f;
+}
+
+body.dark-mode .badge {
+  background: #00b4d8 !important;
+  color: #fff !important;
+}
+
+body.dark-mode .empty-state {
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+body.dark-mode .empty-state h4 {
+  color: #90e0ef;
+}
+body.dark-mode .empty-state p {
+  color: #ccc;
+}
